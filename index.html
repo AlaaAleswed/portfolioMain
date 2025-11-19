@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alaa's Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Al<span>aa</span></div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#exp">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Alaa Aleswed</h1>
+          <h3>Fullstack Developer</h3>
+          <p> I'm creative developer based in Amman, and I'm very passionate and dedicated to my work. </p>
+          <div class="btn-group">
+            <a href="#contact" class="btn btn-primary"
+              >Contact <i class="fas fa-paper-plane"></i
+            ></a>
+            <a href="#projects" class="btn btn-secondary"
+              >My Projects <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/alaa.aleswed"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/alaa-aleswed/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/AlaaAleswed"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="circle-bg"></div>
+          <img src="assets/AlaaNobackground.png" alt="Alaa's pic" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-left">
+          <div class="about-img">
+            <img src="assets/Hand coding-bro (1).svg" alt="" />
+          </div>
+        </div>
+        <div class="about-right">
+          <h2>
+            About Me
+            <span class="arrow-decoration">
+              <svg width="60" height="40" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,20 Q30,2 58,20" stroke="#FFD700" stroke-width="4" stroke-linecap="round"/>
+                <path d="M45,10 L58,20 L45,30"stroke="#FFD700" stroke-width="4" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+          </h2>
+          <p>
+            I'm a passionate Web Developer with a strong focus on creating
+            clean, responsive, and user-friendly websites. I enjoy turning ideas
+            into real digital experiences using modern web technologies. I'm
+            always learning, improving, and exploring new tools to build better
+            and more efficient solutions.
+          </p>
+          <div class="about-actions">
+            <a href="assets/CV.pdf" download class="btn-download">
+              Download CV
+              <i class="fa-solid fa-download"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="education">
+      <div class="container">
+        <h2 class="section-title">
+          My Education
+          <span class="line"></span>
+        </h2>
+        <div class="education-timeline">
+          <div class="edu-item">
+            <div class="edu-year">2021-2025</div>
+            <div class="edu-card">
+              <h3>Bachelor Degree in Computer Science</h3>
+              <h4>University of Jordan</h4>
+              <p>
+                I studied Computer Science at the University of Jordan, where I
+                learned software development, algorithms, databases, and
+                full-stack web development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">
+          Recent Projects
+          <span class="line"></span>
+        </h2>
+        <div class="projects-grid">
+          <div class="project-item" data-category="uiux">
+            <img src="assets/beCreative.png" alt="Project 1" />
+            <div class="project-overlay">
+              <h3>Be Creative</h3>
+              <p>Fullstack Website</p>
+              <a
+                href="https://github.com/AlaaAleswed/GiveAndGather.git"
+                class="project-link"
+                target="_blank">
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-item" data-category="branding">
+            <img src="assets/giveAndGather.png" alt="Project 2" />
+            <div class="project-overlay">
+              <h3>Give & Gather</h3>
+              <p>Fullstack Website</p>
+              <a href="https://github.com/AlaaAleswed/GiveAndGather.git" class="project-link" target="_blank">
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-item" data-category="web">
+            <img src="assets/bookHub.png" alt="Project 3" />
+            <div class="project-overlay">
+              <h3>Book Hub</h3>
+              <p>Web Application with API Integration</p>
+              <a href="https://github.com/AlaaAleswed/BookHubProject.git" class="project-link" target="_blank">
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-item" data-category="uiux">
+            <img src="assets/weatherApp.png" alt="Project 4" />
+            <div class="project-overlay">
+              <h3>Wethear App</h3>
+              <p>Web Application with API Integration</p>
+              <a href="https://github.com/AlaaAleswed/weatherApp.git" class="project-link" target="_blank">
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="exp" id="exp">
+      <div class="container">
+        <h2 class="section-title big-title">
+          My<br />Experience
+          <span class="underline"></span>
+        </h2>
+        <div class="exp-list">
+          <div class="exp-item">
+            <span class="exp-num">01</span>
+            <h3>Dot Jordan</h3>
+            <p>
+              As Full Stack Traniee Developer I worked with ReactJs , NodeJS,
+              MongoDB and APIs
+            </p>
+            <div class="arrow">→</div>
+          </div>
+          <div class="exp-item">
+            <span class="exp-num">02</span>
+            <h3>Estarta Solutuin</h3>
+            <p>
+              As Frontend Traniee Developer I developed responsive interfaces
+              and worked with bootstrap.
+            </p>
+            <div class="arrow">→</div>
+          </div>
+<!--  -->
+          <div class="exp-item">
+            <span class="exp-num">03</span>
+            <h3>Orange Jordan</h3>
+            <p>
+              As Full Stack Traniee Developer I worked with ReactJs and PHP
+              laravel.
+            </p>
+            <div class="arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-contact" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="contact-info">
+            <h2>Let's work<br />together<span class="dot">.</span></h2>
+
+            <div class="contact-details">
+              <a href="tel:+9627048347" class="contact-line">
+                <i class="fas fa-phone"></i>
+                <span>+962 79 704 8347</span>
+              </a>
+              <a href="mailto:alaa.aleswed03@gmail.com" class="contact-line">
+                <i class="fas fa-envelope"></i>
+                <span>alaa.aleswed03@gmail.com</span>
+              </a>
+            </div>
+
+            <div class="social-links">
+              <a href="https://www.facebook.com/alaa.aleswed1" target="_blank"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="https://www.instagram.com/alaa.aleswed" target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://www.linkedin.com/in/alaa-aleswed/"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="https://github.com/AlaaAleswed"
+                ><i class="fab fa-github"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="contact-cta">
+            <h3>send an Email</h3>
+            <a
+              href="mailto:alaa.aleswed03@gmail.com"
+              class="btn btn-primary large"
+            >
+              Hire Me <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
