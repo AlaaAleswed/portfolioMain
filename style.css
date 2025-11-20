@@ -13,8 +13,8 @@
         box-sizing: border-box;
       }
       html {
-  scroll-behavior: smooth;
-}
+        scroll-behavior: smooth;
+        }
       body {
         font-family: "Poppins", sans-serif;
         background: #fff;
@@ -206,6 +206,7 @@
         line-height: 45px;
         color: #aaa;
         transition: 0.3s;
+        text-decoration: none;
       }
 
       .social-links a:hover {
@@ -413,7 +414,7 @@
       }
 
       .education {
-        padding: 110px 5%;
+        padding: 50px 5%;
         background: var(--light);
         position: relative;
       }
@@ -448,7 +449,7 @@
       .education-timeline::before {
         content: "";
         position: absolute;
-        left: 50%;
+        /* left: 50%; */
         transform: translateX(-50%);
         width: 4px;
         height: 100%;
@@ -463,7 +464,7 @@
         margin-bottom: 80px;
         position: relative;
       }
-
+/* 
       .edu-year {
         font-size: 52px;
         font-weight: 900;
@@ -474,18 +475,19 @@
         left: 75%;
         transform: translateX(-50%);
         z-index: 1;
-      }
+      } */
 
       .edu-card {
         background: white;
-        padding: 30px 35px;
+        padding: 15px 35px;
         border-radius: 20px;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-        width: 45%;
+        width: 100%;
         position: relative;
         transition: 0.4s;
+        margin-left: 25px;
       }
-
+/* 
       .edu-card::before {
         content: "";
         position: absolute;
@@ -495,15 +497,15 @@
         background: var(--green);
         border-radius: 50%;
         box-shadow: 0 0 0 8px rgba(155, 191, 171, 0.2);
-      }
+      } */
 
-      .edu-item:not(.reverse) .edu-card::before {
+      /* .edu-item:not(.reverse) .edu-card::before {
         right: -60px;
       }
 
       .edu-item.reverse .edu-card::before {
         left: -60px;
-      }
+      } */
 
       .edu-card h3 {
         font-size: 24px;
@@ -569,7 +571,7 @@
       /* ******************************************************************************************* */
 
       .projects {
-        padding: 80px 5% 160px;
+        padding: 90px 5% ;
         background: white;
       }
 
@@ -671,7 +673,7 @@
 /* ******************************************************************************************* */
 
       .exp {
-        padding: 110px 5% 140px;
+        padding: 0 5% 140px;
         background: #f8f9fa;
       }
 
